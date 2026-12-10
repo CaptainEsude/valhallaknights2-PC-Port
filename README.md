@@ -2,6 +2,10 @@
 
 Play the original adventure with your party, equipment, quests, music, and movies in a recompiled Windows host. The launcher uses the included game data and runs without a PSP EBOOT. The improvements below ship together in the playtest.
 
+**This Game is still in development and completely free.**
+
+If you’d like to donate so I can keep working on major improvements, or just wanna buy me a Ghost, [you can support me on PayPal](https://paypal.me/Esude).
+
 ## Download and play
 
 1. On a Windows PC with a DirectX 12 hardware GPU, download **[Setup.exe](https://github.com/CaptainEsude/valhallaknights2-PC-Port/raw/refs/heads/main/Setup.exe)** into a writable folder. For a standalone setup or a GitHub ZIP containing large-file pointers, install [Git for Windows](https://gitforwindows.org/) with Git LFS enabled. GitHub may ask you to sign in.
@@ -46,6 +50,13 @@ If setup reports a hash mismatch, keep your existing pack somewhere safe, run `g
 Use **WASD** to move, **arrow keys** for the D-pad, **K** to confirm/interact, **L** to cancel, **J** for Square, and **I** for Triangle. **Enter** is Start and **Backspace** is Select. The full bindings, controller setup, and recording controls are in [CONTROLS.txt](CONTROLS.txt).
 
 Saves are local to `runtime/bin/saves/NPUH10041/`. Back up that folder before replacing or moving an installation. A new download starts with your own save history.
+
+## Reporting bugs and slowdowns
+
+1. When a visual glitch or slowdown happens, press **F8 once**. If it happens while moving, continue along the same route for about 10 seconds. A screenshot also helps show what you saw.
+2. Exit the game normally so it finishes writing the F8 capture. If the game crashed or never opened, share whatever logs it wrote.
+3. Open the `logs` folder beside **Valhalla Knights BS.exe** and choose the `play-...` folder for that session. Attach `stderr.log` for rendering and frame timing, `events.tsv` for in-game events, and `launcher.log` for startup or exit problems. If F8 produced `preview-geometry.bin` and `preview-geometry.bin.tsv`, keep them together. If the capture is too large to attach, start with the text logs.
+4. [Open a GitHub issue](https://github.com/CaptainEsude/valhallaknights2-PC-Port/issues). Include the area or nearest landmark, steps to reproduce, what you expected, and what happened. For graphics issues, include your GPU, resolution, graphics preset, and whether the issue continued when you stopped moving. Review local file paths before sharing logs publicly.
 
 ## Playtest status
 
