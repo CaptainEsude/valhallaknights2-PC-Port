@@ -1,0 +1,169 @@
+Valhalla Knights BS - Windows, PS5, Xbox and Steam controls
+========================================================
+
+Xbox controllers (USB / Windows wireless or Bluetooth)
+----------------------------------------------------
+A / B / X / Y:         Cross / Circle / Square / Triangle
+LB / RB:               L1 / R1 (original PSP L / R)
+Menu / Start:          Options (original PSP Start)
+View / Back:           Create (original PSP Select)
+Left stick:            Same circular analog movement as PS5
+Right stick left/right: Same analog camera yaw as PS5
+D-pad:                 Same menu navigation and original PSP D-pad
+LT/RT, stick clicks and Guide: unassigned, matching the PS5 layout below.
+On-screen PlayStation button symbols remain unchanged: Cross means Xbox A.
+
+Connect a Windows XInput-compatible controller; no Steam or extra game DLL is
+needed for Xbox. Keep controls neutral briefly after connection/focus changes.
+The first available XInput slot is selected and retained until disconnected.
+Disconnected devices are checked once per second, not continuously.
+
+Steam Controller / Steam Input
+------------------------------
+Add "Valhalla Knights BS.exe" from this folder as a non-Steam game and launch
+that shortcut through Steam. Enable Steam Input for the shortcut and use a
+Gamepad layout, NOT a keyboard/mouse desktop layout. Map the left stick/pad to
+Left Joystick and the right stick/trackpad to Right Joystick (not Mouse).
+Face buttons, bumpers, Menu/Back and D-pad follow the Xbox mapping above.
+Steam Input supplies the XInput gamepad; Steam must remain running for this path.
+No Steam SDK, account login or controller driver is installed by the game.
+Grip buttons, gyro and trackpad clicks can be assigned in Steam to existing
+gamepad controls; this game does not invent separate actions for them.
+
+One controller drives the player: XInput has priority over physical PS5 Raw
+Input to avoid duplicate presses when Steam remaps a DualSense. Disconnect the
+XInput pad or disable its remapping to return to direct PS5 input. A second
+XInput pad cannot steal the active slot. Keyboard remains available throughout.
+Physical Xbox/Steam hardware and Steam overlay injection still need live testing.
+
+PS5 DualSense (USB cable or Windows Bluetooth pairing)
+-----------------------------------------------------
+Left stick:            Circular analog movement (native radial response)
+Right stick left/right: Analog camera yaw (native camera hook; not D-pad keys)
+D-pad:                 Original PSP D-pad
+Cross/Circle/Square/Triangle: Same original PSP face buttons
+L1 / R1:               Original PSP L / R
+Options:               Original PSP Start
+Create:                Original PSP Select
+
+Connect a standard Sony DualSense before launch or while the game is running.
+USB needs a data-capable cable. For Bluetooth, pair it in Windows Bluetooth
+settings first (hold Create + PS until the light flashes, then add the controller).
+The game does not change Windows pairing, controller firmware or device drivers.
+Steam Input / DS4Windows are not required for direct PS5 support. Their XInput
+gamepad output is also supported and takes priority over direct PS5 reports.
+Avoid layouts that emit both keyboard presses and gamepad buttons for one press.
+
+Keep buttons released and both sticks centered briefly after connecting,
+returning to the game, or closing a native dialog. This prevents stuck input or
+a held confirmation accidentally activating the next screen. Unplugging releases
+controller input but retains any keyboard keys still held. USB has priority if
+both USB and Bluetooth interfaces appear; only one controller drives the player.
+
+Right-stick vertical, L2/R2, L3/R3, touchpad, PS/mute, vibration and adaptive
+triggers remain unassigned. Right-stick horizontal turns the original normal
+camera with continuous magnitude, keeping collision and scripted cameras intact.
+Configure runtime/bin/mods/remaster.ini: right_stick=0 disables this
+modification, speed_percent=100 is original full-turn speed. Physical controller
+feel/direction still needs a user playtest. The device parser retains a small
+12/128 neutral filter. The native movement modification then uses a circular
+12% inner / 98% outer range, preserves angle, and clamps length to one. Walking
+versus running depends on vector length (field85%, battle90%), not one axis.
+The separate field speed/animation gate now also uses radius; full diagonal
+input therefore runs too. Original battle backpedal, actor-state restrictions,
+collision, D-pad and camera rules remain unchanged. WASD diagonals use the same
+radial conversion. DualSense Edge and third-party PS5 pads are not validated/supported
+by this initial standard-DualSense device filter.
+
+Keyboard (unchanged)
+--------------------
+
+Original analog stick:  W = forward/up, A = left, S = backward/down, D = right
+Original D-pad:         Arrow keys = up, left, down, right
+
+Cross:                 K
+Circle:                L
+Square:                J
+Triangle:              I
+Left shoulder:         Q
+Right shoulder:        E
+Start:                 Enter
+Select:                Backspace
+
+Title menu > Options
+--------------------
+Options replaces Gallery in its original title-menu position; no extra row.
+The original title texture, white/yellow selection states and cursor are used;
+only Gallery's artwork and confirmation action have changed.
+Arrow keys / controller D-pad: Up/Down selects a row; Left/Right changes it.
+K / Cross: confirm Apply or Back. L / Circle: cancel unapplied changes.
+Resolution: current desktop/native first, then fitting 4K, 1440p (2K), 1080p
+and 720p presets. Current custom dimensions remain selectable when they fit.
+Display resolution controls output pixels independently from Graphics quality.
+Graphics quality: Low = 720p/1x textures; Medium = 1080p/2x (default);
+High = 1440p/3x; Ultra = 2160p (4K)/4x. Apply then restart for quality changes.
+World/model textures use these tiers; enhanced UI and text remain enabled.
+Apply uses borderless mode when the selected size cannot fit a decorated window.
+F11 still switches borderless/windowed, without changing an explicitly chosen
+output resolution. No exclusive display-mode change is made.
+Master volume: 0-100%, in 5% steps, for this game's audio session only.
+Apply saves runtime/bin/mods/pc-settings.ini; it does not modify game saves.
+Back discards changes made since the last Apply.
+
+Window shape / HUD
+------------------
+The 3D view adapts to the window aspect ratio without stretching. Taller screens
+show more above/below; wider screens show more to the sides. The minimap anchors
+to the top-right and the battle party row to the top. Their artwork, markers and
+text keep their proportions. The party-menu parchment fills the window. Its
+sidebar rows gain spacing, stats sit near the top, and XP/help sit near the
+bottom. Character columns spread across wider windows without stretching the
+models or lettering. Selection frames and cursors follow their panels.
+
+WASD and arrow keys are independent and can be held together. Diagonal stick
+movement is normalized; opposing keys cancel on that axis. Releasing all WASD
+keys returns the stick to its center. Switching away from the game or entering
+the native naming window releases both stick and buttons to avoid stuck input.
+
+Keyboard and controller buttons are combined independently. WASD takes priority
+over the controller stick while any WASD key is held; releasing WASD returns to
+the controller's current stick position. Neither device releases the other's
+held buttons. A configurable binding menu remains future work.
+
+Name entry: type normally; Enter accepts and Escape cancels. Gameplay controls
+do not receive letters typed into that window. Controller input is suppressed
+during naming; a controller-operated on-screen keyboard is not implemented.
+
+Inn Save Game: opens a native parchment confirmation window.
+K or Enter = Save; L or Escape = Cancel. Mouse buttons also work.
+Controller: D-pad chooses Save/Cancel; Cross confirms the focused choice and
+Circle cancels. Default choice is Save. Release the inn's confirm button before
+pressing Cross again; opening the dialog never automatically saves.
+Closing the save window cancels; closing the game window exits the game.
+Saves use runtime/bin/saves/NPUH10041/VALHALLAKNIGHTS2BS/DATA.BIN.
+The previous payload is retained as DATA.BIN.bak after a successful replacement.
+
+Continue: immediately loads the newest valid manual or autosave. No second
+confirmation or save selector is shown. Timestamp ties prefer the manual save.
+Autosave keeps three separate generations and skips corrupt containers without
+changing the manual inn save. If no valid source remains, loading reports an error.
+
+Adapter implementation and protocol/test details:
+recompiled/src/services/controller/CONTROLLER.txt
+Official pairing guide:
+https://controller.dl.playstation.net/controller/lang/gb/2100004.html
+
+Speech recording (default Windows microphone)
+---------------------------------------------
+F9: record the open speech bubble; F9 again restarts the unsaved take.
+Space: stop, trim quiet leading/trailing audio, save and link.
+Space after saving: play/replay the saved take.
+X / normal confirm: continue dialogue normally. No Esc recording control.
+Continuing before saving discards the unsaved take. Saved takes are retained.
+Losing game focus or closing the bubble stops recording. Maximum 120 seconds.
+The microphone opens ONLY after F9. Use headphones to avoid recording game audio.
+One bubble must be open; period-only lines are not recordable.
+Identical text shares one recording. Playback starts on the matching bubble-open
+event. The audio editor adopts these recordings when refreshed.
+Optional tuning: runtime/bin/mods/voice/recording.ini, [recording],
+silence_threshold=260 and edge_padding_ms=80 (milliseconds).
