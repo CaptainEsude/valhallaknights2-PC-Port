@@ -5,3 +5,4 @@ runtime/streaming/scene-streaming.bin filter=lfs diff=lfs merge=lfs -text
 texture-packs/hd-runtime-4x/textures.vkhd filter=lfs diff=lfs merge=lfs -text
 
 texture-packs/hd-runtime-4x/textures.vkhd.part[12] filter=lfs diff=lfs merge=lfs -text
+runtime/bin/mods/hd-font/font.vkhd filter=lfs diff=lfs merge=lfs -text

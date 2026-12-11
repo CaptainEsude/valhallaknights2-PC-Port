@@ -11,7 +11,7 @@ If you’d like to donate so I can keep working on major improvements, or just w
 1. On a Windows PC with a DirectX 12 hardware GPU, download **[Setup.exe](https://github.com/CaptainEsude/valhallaknights2-PC-Port/raw/refs/heads/main/Setup.exe)** into a writable folder. For a standalone setup or a GitHub ZIP containing large-file pointers, install [Git for Windows](https://gitforwindows.org/) with Git LFS enabled. GitHub may ask you to sign in.
 2. Double-click **Setup.exe**. It downloads a complete checkout into a `Windows Playtest` subfolder when needed. Inside an existing clone, it fetches missing large files. Allow space for the checkout, the Git LFS cache, and the assembled 3.8 GB texture pack.
 3. Wait for **Ready to play**. Setup joins the two texture parts and verifies the result against its SHA-256 hash. You can run setup again to check an existing pack.
-4. Open **Valhalla Knights BS.exe** in the folder printed by setup. Keep the launcher alongside `runtime` and `texture-packs`. Choose **New Game** for a fresh party or **Continue** for your newest local save.
+4. Open **Valhalla Knights BS.exe** in the folder printed by setup. Keep the launcher alongside `runtime` and `texture-packs`. Choose **New Game** for a fresh party or **Continue** ~~for your newest local save~~.
 
 If you prefer Git, run these commands in PowerShell, then open the game launcher:
 
@@ -42,14 +42,14 @@ If setup reports a hash mismatch, keep your existing pack somewhere safe, run `g
 | Movement and controllers | Keyboard diagonals and analog sticks use circular movement. Xbox/XInput, standard DualSense over USB or Bluetooth, and Steam Input gamepad layouts have support. Input is released on focus changes and disconnects. |
 | Music and speech | The playtest includes a soundtrack assignment and its audio clip. With a dialogue bubble open, F9 starts recording from the default microphone. Space trims, saves, and links the take. Matching dialogue can replay it. |
 | Gameplay configuration | The packaged behavior settings include 22 recipe entries covering class-pair names, named behaviors, and the disabled Cleanse Punish recipe. |
-| Saves and text entry | The inn has a native save confirmation and keeps the previous manual save as a backup. Three rotating autosaves support area checkpoints. Continue picks the newest valid save. Native name entry accepts keyboard input. |
+| Saves and text entry | ~~The inn has a native save confirmation and keeps the previous manual save as a backup. Three rotating autosaves support area checkpoints. Continue picks the newest valid save.~~ Native name entry accepts keyboard input. |
 | Diagnostics | F8 captures a rendering interval. Exit the game normally to write the detailed capture. Session logs record frame timing, GPU work, scene requests, and sampled player positions for troubleshooting. |
 
 ## Controls and saves
 
 Use **WASD** to move, **arrow keys** for the D-pad, **K** to confirm/interact, **L** to cancel, **J** for Square, and **I** for Triangle. **Enter** is Start and **Backspace** is Select. The full bindings, controller setup, and recording controls are in [CONTROLS.txt](CONTROLS.txt).
 
-Saves are local to `runtime/bin/saves/NPUH10041/`. Back up that folder before replacing or moving an installation. A new download starts with your own save history.
+~~Saves are local to `runtime/bin/saves/NPUH10041/`. Back up that folder before replacing or moving an installation.~~ A new download starts with your own save history.
 
 ## Reporting bugs and slowdowns
 
@@ -62,3 +62,12 @@ Saves are local to `runtime/bin/saves/NPUH10041/`. Back up that folder before re
 
 Domerul Forest can lose frame rate during movement on Ultra. A 2560 × 1600 test measured about 54–55 FPS during movement and approximately 60 FPS after settling. This is an open performance issue. Broader warp coverage, full-party behavior across all locations, and physical controller testing remain ongoing.
 
+## 0.02 release notes
+
+The crossed-out instructions above describe the 0.01 build. In 0.02, **Continue** opens five manual save slots and one autosave. The inn and crystals use the in-game parchment. Back up the entire `runtime/bin/saves/` folder when upgrading.
+
+- Save slots preview the character, equipment and idle animation. Character names can be typed directly on the creation screen.
+- The title artwork and Continue parchment support higher-resolution presentation. Select **Close Game** below **Options**, or press **Alt+F4**, to exit and finish writing session logs.
+- The Monk's eligible battle recovery restores 1 HP every two seconds. Guild noticeboards now show their original wood grain.
+
+See the [versioned changelog](CHANGELOG.md) for the full update and download instructions.

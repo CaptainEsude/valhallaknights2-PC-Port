@@ -134,14 +134,7 @@ Name entry: type normally; Enter accepts and Escape cancels. Gameplay controls
 do not receive letters typed into that window. Controller input is suppressed
 during naming; a controller-operated on-screen keyboard is not implemented.
 
-Inn Save Game: opens a native parchment confirmation window.
-K or Enter = Save; L or Escape = Cancel. Mouse buttons also work.
-Controller: D-pad chooses Save/Cancel; Cross confirms the focused choice and
-Circle cancels. Default choice is Save. Release the inn's confirm button before
-pressing Cross again; opening the dialog never automatically saves.
-Closing the save window cancels; closing the game window exits the game.
-Saves use runtime/bin/saves/NPUH10041/VALHALLAKNIGHTS2BS/DATA.BIN.
-The previous payload is retained as DATA.BIN.bak after a successful replacement.
+Inn and crystal saves use the in-game parchment. Use D-pad or left stick up/down to select a slot. Cross (Xbox A) confirms. Circle (Xbox B) backs out. Press confirm twice to overwrite an occupied manual slot. Slot 6 is reserved for autosave.
 
 Continue: immediately loads the newest valid manual or autosave. No second
 confirmation or save selector is shown. Timestamp ties prefer the manual save.
