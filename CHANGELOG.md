@@ -1,3 +1,23 @@
+# December 12, 2026
+
+## Windows Playtest 0.03 — Automatic updates
+
+[Download VK2BS-Player.exe](https://github.com/CaptainEsude/valhallaknights2-PC-Port/releases/download/v0.03/VK2BS-Player.exe) and run it each time you play. If you already downloaded this launcher with 0.02, open your existing copy.
+
+- The launcher checks GitHub for a stable release before downloading. A fresh installation needs both packages. Players updating from 0.02 can reuse the verified artwork.
+- Each downloaded ZIP is checked against GitHub's SHA-256 digest. If the update fails or GitHub is offline, the launcher can start the installed copy.
+- Saves, logs and display settings carry over between launcher updates. The launcher uses Windows' built-in .NET Framework and requires no Git or Git LFS installation.
+
+This release focuses on installation and updates. Gameplay and artwork are carried forward from 0.02.
+
+### Moving from a portable copy
+
+Run the player launcher once, then close the game. Back up both save folders before copying the contents of your portable `runtime/bin/saves` into `%LOCALAPPDATA%\VK2BS Player\player-data\runtime\bin\saves`. Session logs are under `%LOCALAPPDATA%\VK2BS Player\player-data\logs`.
+
+### Manual installation
+
+Extract **VK2BS-0.03-Game.zip** and **VK2BS-0.03-Artwork.zip** into the same folder. Open **Valhalla Knights BS.exe** for portable play. **Setup.exe** remains available for the Git-based installation.
+
 # Windows Playtest 0.02
 
 December 11, 2026

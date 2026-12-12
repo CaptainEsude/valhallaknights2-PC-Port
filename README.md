@@ -1,10 +1,10 @@
-# Valhalla Knights 2: Battle Stance — Windows Playtest
+# Valhalla Knights 2: Battle Stance â€” Windows Playtest
 
 Play the original adventure with your party, equipment, quests, music, and movies in a recompiled Windows host. The launcher uses the included game data and runs without a PSP EBOOT. The improvements below ship together in the playtest.
 
 **This Game is still in development and completely free.**
 
-If you’d like to donate so I can keep working on major improvements, or just wanna buy me a Ghost, [you can support me on PayPal](https://paypal.me/Esude).
+If youâ€™d like to donate so I can keep working on major improvements, or just wanna buy me a Ghost, [you can support me on PayPal](https://paypal.me/Esude).
 
 ## Download and play
 
@@ -37,7 +37,7 @@ If setup reports a hash mismatch, keep your existing pack somewhere safe, run `g
 | Windows runtime | The Windows launcher starts the recompiled game host with the packaged field initialization data, original scene and equipment archives, movies, and music. |
 | Display settings | Title menu **Options** provides desktop/native output and fitting presets through 4K, graphics quality, and master volume. F11 toggles borderless and windowed display. Apply settings and restart after changing graphics quality. |
 | Camera and HUD | The 3D view follows the window aspect ratio. The minimap, party row, parchment menus, cursor, and help panels have screen-aware positioning. Horizontal right-stick input turns the field camera with analog speed. |
-| Artwork and text | The package includes the 4× artwork pack, a catalog for integer texture scaling, enhanced font artwork, and UI filtering. Graphics quality selects the world texture tier. |
+| Artwork and text | The package includes the 4Ã— artwork pack, a catalog for integer texture scaling, enhanced font artwork, and UI filtering. Graphics quality selects the world texture tier. |
 | Color | Material grading boosts muted colors and lifts midtones while preserving the original vertex lighting and fog. The packaged settings control strength, vibrance, and midtone lift. |
 | Movement and controllers | Keyboard diagonals and analog sticks use circular movement. Xbox/XInput, standard DualSense over USB or Bluetooth, and Steam Input gamepad layouts have support. Input is released on focus changes and disconnects. |
 | Music and speech | The playtest includes a soundtrack assignment and its audio clip. With a dialogue bubble open, F9 starts recording from the default microphone. Space trims, saves, and links the take. Matching dialogue can replay it. |
@@ -60,7 +60,7 @@ Use **WASD** to move, **arrow keys** for the D-pad, **K** to confirm/interact, *
 
 ## Playtest status
 
-Domerul Forest can lose frame rate during movement on Ultra. A 2560 × 1600 test measured about 54–55 FPS during movement and approximately 60 FPS after settling. This is an open performance issue. Broader warp coverage, full-party behavior across all locations, and physical controller testing remain ongoing.
+Domerul Forest can lose frame rate during movement on Ultra. A 2560 Ã— 1600 test measured about 54â€“55 FPS during movement and approximately 60 FPS after settling. This is an open performance issue. Broader warp coverage, full-party behavior across all locations, and physical controller testing remain ongoing.
 
 ## 0.02 release notes
 
@@ -71,3 +71,21 @@ The crossed-out instructions above describe the 0.01 build. In 0.02, **Continue*
 - The Monk's eligible battle recovery restores 1 HP every two seconds. Guild noticeboards now show their original wood grain.
 
 See the [versioned changelog](CHANGELOG.md) for the full update and download instructions.
+
+## Windows Playtest 0.03 — Automatic updates
+
+[Download VK2BS-Player.exe](https://github.com/CaptainEsude/valhallaknights2-PC-Port/releases/download/v0.03/VK2BS-Player.exe) and run it each time you play. If you already downloaded this launcher with 0.02, open your existing copy.
+
+- The launcher checks GitHub for a stable release before downloading. A fresh installation needs both packages. Players updating from 0.02 can reuse the verified artwork.
+- Each downloaded ZIP is checked against GitHub's SHA-256 digest. If the update fails or GitHub is offline, the launcher can start the installed copy.
+- Saves, logs and display settings carry over between launcher updates. The launcher uses Windows' built-in .NET Framework and requires no Git or Git LFS installation.
+
+This release focuses on installation and updates. Gameplay and artwork are carried forward from 0.02.
+
+### Moving from a portable copy
+
+Run the player launcher once, then close the game. Back up both save folders before copying the contents of your portable `runtime/bin/saves` into `%LOCALAPPDATA%\VK2BS Player\player-data\runtime\bin\saves`. Session logs are under `%LOCALAPPDATA%\VK2BS Player\player-data\logs`.
+
+### Manual installation
+
+Extract **VK2BS-0.03-Game.zip** and **VK2BS-0.03-Artwork.zip** into the same folder. Open **Valhalla Knights BS.exe** for portable play. **Setup.exe** remains available for the Git-based installation.
