@@ -2,3 +2,7 @@
 /runtime/bin/saves/
 
 /texture-packs/hd-runtime-4x/textures.vkhd
+
+*development.exe
+/player-updates/
+/runtime/bin/plugins/save-menu/portraits/

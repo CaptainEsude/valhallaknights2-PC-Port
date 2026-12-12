@@ -8,6 +8,10 @@ If youâ€™d like to donate so I can keep working on major improvements, or j
 
 ## Download and play
 
+[Get the 0.03 Windows launcher](https://github.com/CaptainEsude/valhallaknights2-PC-Port/releases/download/v0.03/VK2BS-0.03-Launcher.zip). Extract **Valhalla Knights BS.exe** into its own folder and open it to install, update and play.
+
+### Alternative Git setup
+
 1. On a Windows PC with a DirectX 12 hardware GPU, download **[Setup.exe](https://github.com/CaptainEsude/valhallaknights2-PC-Port/raw/refs/heads/main/Setup.exe)** into a writable folder. For a standalone setup or a GitHub ZIP containing large-file pointers, install [Git for Windows](https://gitforwindows.org/) with Git LFS enabled. GitHub may ask you to sign in.
 2. Double-click **Setup.exe**. It downloads a complete checkout into a `Windows Playtest` subfolder when needed. Inside an existing clone, it fetches missing large files. Allow space for the checkout, the Git LFS cache, and the assembled 3.8 GB texture pack.
 3. Wait for **Ready to play**. Setup joins the two texture parts and verifies the result against its SHA-256 hash. You can run setup again to check an existing pack.
@@ -74,18 +78,14 @@ See the [versioned changelog](CHANGELOG.md) for the full update and download ins
 
 ## Windows Playtest 0.03 — Automatic updates
 
-[Download VK2BS-Player.exe](https://github.com/CaptainEsude/valhallaknights2-PC-Port/releases/download/v0.03/VK2BS-Player.exe) and run it each time you play. If you already downloaded this launcher with 0.02, open your existing copy.
+[Download the Windows launcher ZIP](https://github.com/CaptainEsude/valhallaknights2-PC-Port/releases/download/v0.03/VK2BS-0.03-Launcher.zip). Extract **Valhalla Knights BS.exe** into its own folder and open it whenever you play. It checks GitHub, verifies downloads and starts the game. Windows provides the framework it uses. Git and Git LFS are optional.
 
-- The launcher checks GitHub for a stable release before downloading. A fresh installation needs both packages. Players updating from 0.02 can reuse the verified artwork.
-- Each downloaded ZIP is checked against GitHub's SHA-256 digest. If the update fails or GitHub is offline, the launcher can start the installed copy.
-- Saves, logs and display settings carry over between launcher updates. The launcher uses Windows' built-in .NET Framework and requires no Git or Git LFS installation.
+- The first run downloads the game and artwork. Later launches skip current packages and reuse verified artwork when possible.
+- If GitHub is offline or an update fails, the launcher can start the installed game.
+- Existing launcher users can open the new executable to use their current player installation. Saves and logs live under `%LOCALAPPDATA%\VK2BS Player\player-data`. This corrected 0.03 package replaces the separate updater.
 
-This release focuses on installation and updates. Gameplay and artwork are carried forward from 0.02.
+### Portable play
 
-### Moving from a portable copy
+Extract **VK2BS-0.03-Game.zip** and **VK2BS-0.03-Artwork.zip** into the same folder and open **Valhalla Knights BS.exe**. For an existing portable installation, back up `runtime/bin/saves` and your settings first. You can reuse the 0.03 artwork. Portable saves and logs stay in the original folder during launcher updates.
 
-Run the player launcher once, then close the game. Back up both save folders before copying the contents of your portable `runtime/bin/saves` into `%LOCALAPPDATA%\VK2BS Player\player-data\runtime\bin\saves`. Session logs are under `%LOCALAPPDATA%\VK2BS Player\player-data\logs`.
-
-### Manual installation
-
-Extract **VK2BS-0.03-Game.zip** and **VK2BS-0.03-Artwork.zip** into the same folder. Open **Valhalla Knights BS.exe** for portable play. **Setup.exe** remains available for the Git-based installation.
+Gameplay and artwork carry forward from 0.02. **Setup.exe** is also available for Git-based installs.
